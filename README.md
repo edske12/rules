@@ -5,4 +5,4 @@
 ### 1. 金融与券商规则 (`Finance.list`)
 * **GitHub Raw:**
   ```text
-  https://raw.githubusercontent.com/edske12/rules/main/rules/Finance.list
+  https://raw.githubusercontent.com/edske12/rules/main/Finance.list
