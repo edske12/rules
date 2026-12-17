@@ -6,3 +6,7 @@
 * **GitHub Raw:**
   ```text
   https://raw.githubusercontent.com/edske12/rules/main/Finance.list
+### 2. Siri AI 规则 (`SiriAI.list`)
+* **GitHub Raw:**
+  ```text
+  https://raw.githubusercontent.com/edske12/rules/main/SiriAI.list
