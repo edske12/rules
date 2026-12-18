@@ -138,6 +138,9 @@ DOMAIN-SUFFIX,standardchartered.com
 DOMAIN-SUFFIX,standchartbank.sc.omtrdc.net
 DOMAIN-SUFFIX,standchartbank.tt.omtrdc.net
 
+# BOC HK (中银香港)
+DOMAIN-SUFFIX,bochk.com
+
 # iFAST / FSMOne (奕丰环球银行)
 DOMAIN-SUFFIX,fsmone.com
 DOMAIN-SUFFIX,fsmone.com.hk
