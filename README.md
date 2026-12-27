@@ -7,6 +7,7 @@
   ```text
   https://raw.githubusercontent.com/edske12/rules/main/Finance.list
 ### 2. Siri AI 规则 (`SiriAI.list`)
+规则来源于：https://github.com/Kianuni/AppleFlow
 * **GitHub Raw:**
   ```text
   https://raw.githubusercontent.com/edske12/rules/main/SiriAI.list
