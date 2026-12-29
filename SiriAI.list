@@ -2,6 +2,7 @@
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,api-siri-prod.apple.com
 DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,issuer.apple.com
 DOMAIN-SUFFIX,ropes.apple.com
 DOMAIN,mask-api.icloud.com
